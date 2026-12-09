@@ -1,0 +1,89 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "interpreter": "CPython",
+    "platform": "Linux",
+    "architecture": "x86_64"
+  },
+  "rows": 10000,
+  "columns": 4,
+  "rounds_per_query": 15,
+  "seed": 20261030,
+  "queries": [
+    "apple",
+    "report",
+    "port",
+    "invoice weekly",
+    "sku-0017",
+    "rare-marker",
+    "backup",
+    "zz-never-present",
+    "in",
+    ""
+  ],
+  "matched_rows": {
+    "apple": 6821,
+    "report": 6830,
+    "port": 9016,
+    "invoice weekly": 496,
+    "sku-0017": 100,
+    "rare-marker": 11,
+    "backup": 6776,
+    "zz-never-present": 0,
+    "in": 9065,
+    "": 10000
+  },
+  "methods": {
+    "row_scan": {
+      "build_ms": 0.0,
+      "per_query_median_ms": {
+        "apple": 3.178173,
+        "report": 3.123562,
+        "port": 3.072566,
+        "invoice weekly": 3.001209,
+        "sku-0017": 2.530897,
+        "rare-marker": 2.730936,
+        "backup": 2.96124,
+        "zz-never-present": 2.817925,
+        "in": 3.009552,
+        "": 2.187365
+      },
+      "median_lookup_sum_ms": 28.613425,
+      "one_build_plus_queries_ms": 28.613425
+    },
+    "column_projection": {
+      "build_ms": 1.938343,
+      "per_query_median_ms": {
+        "apple": 2.401374,
+        "report": 2.227664,
+        "port": 2.383236,
+        "invoice weekly": 1.88239,
+        "sku-0017": 1.43388,
+        "rare-marker": 1.613528,
+        "backup": 2.064471,
+        "zz-never-present": 1.701569,
+        "in": 2.427994,
+        "": 1.166461
+      },
+      "median_lookup_sum_ms": 19.302567,
+      "one_build_plus_queries_ms": 21.24091
+    },
+    "trigram_index": {
+      "build_ms": 350.012033,
+      "per_query_median_ms": {
+        "apple": 2.693741,
+        "report": 2.714581,
+        "port": 3.05571,
+        "invoice weekly": 1.181263,
+        "sku-0017": 0.058928,
+        "rare-marker": 0.019849,
+        "backup": 2.729183,
+        "zz-never-present": 0.011106,
+        "in": 3.00832,
+        "": 2.174856
+      },
+      "median_lookup_sum_ms": 17.647537,
+      "one_build_plus_queries_ms": 367.65957
+    }
+  }
+}
